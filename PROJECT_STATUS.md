@@ -1,5 +1,10 @@
 # LIVSOLV Project Status
 
+## Compact water storage and bulk chargers (2026-12-06)
+
+- Restored WaterBrick 3.5-gallon and added AquaBrick 3-gallon interlocking options at the top of the water storage product grid. Both use labeled Amazon searches with livsolv-20; current Amazon stock and price unverified. Retained existing alternatives. AquaBrick manufacturer manual confirms dimensions and interlocking design.
+- Added EBL 40-slot and Tenergy 16-slot chargers to gadgets and home emergency lighting guides with tagged Amazon searches. Deployment not yet verified for these changes. Binder checkout unchanged.
+
 ## Rechargeable AAA-to-AA adapter options (2026-11-21)
 
 - Owner requested reliable and budget rechargeable AAA/AA conversion options on the gadgets page. Added separate-component recommendations: standard Panasonic eneloop AAA plus passive AAA-to-AA sleeves; IKEA LADDA AAA four-pack as a smaller upfront purchase. Panasonic/IKEA technical guidance, B&H authorized-dealer listing and PulseTV sleeve listing checked. No all-in-one bundle, adapter reliability or OEM approval claim established.
